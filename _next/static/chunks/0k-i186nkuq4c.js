@@ -1,0 +1,1 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,18566,(o,t,e)=>{t.exports=o.r(76562)},91731,o=>{"use strict";var t=o.i(71645),e=o.i(18566);o.s(["default",0,function({error:o}){(0,t.useEffect)(()=>(console.error("Global error caught:",o),(0,e.notFound)()),[o])}])}]);
